@@ -14,7 +14,7 @@
 - The NVFP4 runtime diff is derived from **vLLM PR #48929** and retains upstream
   project licensing.
 
-Repository-authored wrappers and documentation are MIT licensed. The model
+Repository-authored wrappers and documentation are MITNC-1.0 licensed. The model
 weights and NVIDIA artifacts are not relicensed or redistributed by this
 repository. The arm64 Rust parser binary is a build artifact of vLLM source;
 its exact source commit, build flags, and checksum are documented beside it.

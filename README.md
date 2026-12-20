@@ -7,7 +7,7 @@
 
 [![Hardware](https://img.shields.io/badge/hardware-4×_DGX_Spark-76B900)](#hardware)
 [![vLLM](https://img.shields.io/badge/vLLM-pinned-blue)](docs/ARCHITECTURE.md)
-[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 ## What you get
 
@@ -262,6 +262,6 @@ repository. See [`CREDITS.md`](CREDITS.md) for full provenance.
 
 ## License
 
-Repository-authored deployment code and documentation are MIT licensed. Model
+Repository-authored deployment code and documentation are MITNC-1.0 licensed. Model
 weights, NVIDIA libraries, vLLM, copied upstream patches, and the embedded Rust
 extension retain their respective upstream licenses. See [`CREDITS.md`](CREDITS.md).
